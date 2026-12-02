@@ -1,5 +1,11 @@
 # {{page-title}}
 
+## 1.4.0
+
+| Component                   | Description  | Ticket    |
+| --------------------------- | ------------ | --------- |
+| Granular data service index | The following granular data services have been updated: <br/> <ul> <li> Retrieve MedMij Core - Alert (zib2017/STU3), version 1.0.0 <ul> <li> The data service id has been updated to 71. </ul> <li> Retrieve MedMij Core - Blood pressure (zib2017/STU3), version 1.0.0 <ul> <li> The data service id has been updated to 72. </ul> <li> Retrieve MedMij Core - Body height (zib2017/STU3), version 1.0.0 <ul> <li> The data service id has been updated to 73. </ul> <li> Retrieve MedMij Core - Body temperature (zib2017/STU3), version 1.0.0 <ul> <li> The data service id has been updated to 74. </ul> <li> Retrieve MedMij Core - Body weight (zib2017/STU3), version 1.0.0 <ul> <li> The data service id has been updated to 75. </ul> <li> Retrieve MedMij Core - Fluid balance (zib2017/STU3), version 1.0.0 <ul> <li> The data service id has been updated to 76. </ul> <li> Retrieve MedMij Core - Living situation (zib2017/STU3), version 1.0.0 <ul> <li> The data service id has been updated to 77. </ul> <li> Retrieve MedMij Core - Nutrition advice (zib2017/STU3), version 1.0.0 <ul> <li> The data service id has been updated to 78. </ul> <li> Retrieve MedMij Core - Payer (zib2017/STU3), version 1.0.0 <ul> <li> The data service id has been updated to 79. </ul> <li> Retrieve MedMij Core - Pulse rate (zib2017/STU3), version 1.0.0 <ul> <li> The data service id has been updated to 80. </ul> <li> Retrieve MedMij Core - Respiration (zib2017/STU3), version 1.0.0 <ul> <li> The data service id has been updated to 81. </ul> | [MC-27](https://medmij.atlassian.net/browse/MC-27) |
+
 ## 1.3.0
 
 | Component                   | Description  | Ticket    |
