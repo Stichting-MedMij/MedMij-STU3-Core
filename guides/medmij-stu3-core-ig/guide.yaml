@@ -1,6 +1,6 @@
-title: MedMij STU3 Core IG 1.3.0
+title: MedMij STU3 Core IG 1.4.0
 description: FHIR IG for MedMij STU3 Core
-version: 1.3.0
+version: 1.4.0
 style-root: project
 style-name: MedMij
 numbered-headings: true
