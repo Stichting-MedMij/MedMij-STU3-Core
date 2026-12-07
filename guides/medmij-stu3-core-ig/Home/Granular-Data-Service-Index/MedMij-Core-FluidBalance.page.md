@@ -7,11 +7,11 @@ topic: FluidBalance
 ## Overview
 | | |
 | --- | --- |
-| **Id** | 900000410 |
+| **Id** | 76 |
 | **Data service name without version (English)** | Retrieve MedMij Core - Fluid balance (zib2017/STU3) |
 | **Data service name without version (Dutch)** | Verzamelen MedMij Core - Vochtbalans (zib2017/STU3) |
-| **Data service version** | 1.0.0-rc.3 |
-| **System role(s)** | MMC-FBR-zib2017/STU3-rc.3 (PHR) <br/> MMC-FBB-zib2017/STU3-rc.3 (XIS) |
+| **Data service version** | 1.0.0 |
+| **System role(s)** | MMC-FBR-zib2017/STU3-1.0.0 (PHR) <br/> MMC-FBB-zib2017/STU3-1.0.0 (XIS) |
 | **Used in Implementation Guide(s)** | [Long-term Healthcare](https://simplifier.net/medmij-stu3-long-term-healthcare/) |
 
 ## Functional model
